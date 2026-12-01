@@ -1,8 +1,8 @@
 # typed: strict
 
 cask "playwake" do
-  version "0.4.0"
-  sha256 "d88f3a04ee10c347404fa5aa2006b35aa150a688e965381366811d5c4731d34d"
+  version "0.4.1"
+  sha256 "cb25c4da30f68c06d767ac7ee91529fabb771bebb4a3d4c5a9838c3c11f17bf9"
 
   url "https://github.com/bshk-app/playwake/releases/download/v#{version}/Playwake-#{version}.dmg"
   name "Playwake"
