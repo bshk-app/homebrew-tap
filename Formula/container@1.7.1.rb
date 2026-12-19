@@ -3,9 +3,9 @@
 class ContainerAT171 < Formula
   desc "Create and run Linux containers using lightweight virtual machines"
   homepage "https://github.com/beshkenadze/container"
-  url "https://github.com/beshkenadze/container/releases/download/1.7.1-bshk.2/container-1.7.1-bshk.2-installer-signed.pkg"
-  version "1.7.1-bshk.2"
-  sha256 "07e7760441b673df1c6f7f7c99c257c578b12dae3c5defb6c6e02b3a8a16fefe"
+  url "https://github.com/beshkenadze/container/releases/download/1.7.1-bshk.3/container-1.7.1-bshk.3-installer-signed.pkg"
+  version "1.7.1-bshk.3"
+  sha256 "cbce0e28a18ec51d126a5701e993de427e0f7d131189b4aa324ea24e532bfe4d"
   license "Apache-2.0"
 
   keg_only :versioned_formula
