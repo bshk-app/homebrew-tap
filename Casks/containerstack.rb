@@ -1,8 +1,8 @@
 # typed: strict
 
 cask "containerstack" do
-  version "0.12.0"
-  sha256 "8c0ad78228f74554bf919af5c9da44d4a45dbfec7c3cdeb2c19590d170ab8103"
+  version "0.13.0"
+  sha256 "4b5d94f857d457424e3c7857e09e8700add2ee913b771a5290c4e753c3737300"
 
   url "https://github.com/bshk-app/ContainerStack/releases/download/v#{version}/ContainerStack-#{version}.dmg"
   name "ContainerStack"
