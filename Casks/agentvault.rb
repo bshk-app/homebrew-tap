@@ -1,8 +1,8 @@
 # typed: strict
 
 cask "agentvault" do
-  version "0.3.3"
-  sha256 "a97981c63d6ec20d7a25b3077edf88f1f85da15ecedb535cf31586fa018aef40"
+  version "0.3.4"
+  sha256 "7a53e50b69ecb514b06e3748dfc30709e81f0dad62226a4c574d56065da6339e"
 
   url "https://github.com/bshk-app/agentvault/releases/download/agentvault-#{version}/AgentVault-#{version}.tar.gz"
   name "AgentVault"
