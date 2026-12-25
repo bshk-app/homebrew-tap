@@ -1,8 +1,8 @@
 # typed: strict
 
 cask "containerstack" do
-  version "0.13.0"
-  sha256 "4b5d94f857d457424e3c7857e09e8700add2ee913b771a5290c4e753c3737300"
+  version "0.14.0"
+  sha256 "4323f25aa2e9cd284e79824f6a3542739adc7ba779992d7f3b6bd711d71d71dd"
 
   url "https://github.com/bshk-app/ContainerStack/releases/download/v#{version}/ContainerStack-#{version}.dmg"
   name "ContainerStack"
@@ -15,7 +15,6 @@ cask "containerstack" do
   end
 
   auto_updates true
-  depends_on formula: "bshk-app/tap/container@1.7.1"
   depends_on macos: :tahoe
 
   app "ContainerStack.app"
